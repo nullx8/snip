@@ -1,0 +1,8 @@
+{
+    "default": "fmcodewhiskers",
+    "streams": {
+        "fmcodewhiskers": "https://www.youtube.com/@FMCodeWhiskers/live",
+        "swingfish": "https://www.youtube.com/@swingfish/live",
+        "nullx8": "https://www.youtube.com/@nullx8/live"
+    }
+}
